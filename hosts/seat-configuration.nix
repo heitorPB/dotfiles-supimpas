@@ -96,7 +96,6 @@
     pamixer # PulseAudio Mixer, for avizo
     pavucontrol # GUI for audio control
     pinentry-qt # Pinentry for gnupg
-    qbittorrent
     qpwgraph # Graph based GUI to connect Audio sinks and outputs
     xarchiver # Archiver to use with pcmanfm-qt
 

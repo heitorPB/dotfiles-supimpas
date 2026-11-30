@@ -10,11 +10,10 @@
   # required for zfs. From head -c 8 /etc/machine-id
   networking.hostId = "5a824f81";
 
-  # Machine specific packages
-  environment.systemPackages = with pkgs; [
-    radeontop # Like htop, but for AMD GPUs
-    nvtopPackages.amd # nvtop for AMD GPUs
-  ];
+  # Need this magic here to have s3 uploads working in the new env
+  networking.hosts = {
+    "127.0.0.1" = ["seaweedfs.p4d.svc.cluster.local"];
+  };
 
   boot.blacklistedKernelModules = ["k10temp"]; # Use zenpower instead
   boot.extraModulePackages = [config.boot.kernelPackages.zenpower];
@@ -84,6 +83,7 @@
 
   programs.nix-ld.libraries = [
     pkgs.zlib # For NumPy, psycopg2-binary, etc
+    pkgs.stdenv.cc.cc # For NumPy, etc
   ];
 
   # This option defines the first version of NixOS you have installed on this particular machine,

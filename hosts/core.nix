@@ -143,6 +143,7 @@
     kmon # Kernel monitoring
     lm_sensors # Show my temperatures
     man-pages # More manuals
+    nvtop # GPU monitoring, now for all GPU brands
     pciutils # For lspci(8)
     pinentry-curses # Pinentry for gnupg
     rclone # Added ~/.config/rclone to impermanence

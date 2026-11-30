@@ -18,8 +18,6 @@
 
   # Machine specific packages
   environment.systemPackages = with pkgs; [
-    nvtopPackages.nvidia
-
     # Some rice
     catppuccin-papirus-folders
   ];

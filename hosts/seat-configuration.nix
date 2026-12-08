@@ -175,7 +175,7 @@
   # TODO: move these to ssot
   services.xserver.xkb.layout = "br";
   services.xserver.xkb.model = "thinkpad";
-  console.keyMap = "br-abnt2";
+  console.keyMap = machine.consoleKeymap;
 
   # Fonts.
   fonts = {

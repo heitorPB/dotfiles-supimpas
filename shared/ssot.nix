@@ -30,6 +30,8 @@ rec {
     hostname = "L14";
     location = geolocation.piracicaba;
 
+    consoleKeymap = "br-abnt2";
+
     identityFile = "~/.ssh/id_ed25519.L14";
     gitKey = "heitorpbittencourt@gmail.com";
     gpgPinentryPackage = "qt";
@@ -61,6 +63,8 @@ rec {
   dellG3 = {
     hostname = "G3";
     location = geolocation.piracicaba;
+
+    consoleKeymap = "us";
 
     identityFile = "~/.ssh/id_ed25519.G3";
     gitKey = "heitorpbittencourt@gmail.com";

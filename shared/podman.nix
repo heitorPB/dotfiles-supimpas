@@ -16,6 +16,12 @@ in {
       dockerCompat = !dockerEnabled; # For docker aliases
       dockerSocket.enable = !dockerEnabled;
       defaultNetwork.settings.dns_enabled = true;
+
+      autoPrune = {
+        enable = true;
+        dates = "2weeks";
+        flags = ["--volumes"];
+      };
     };
 
     containers.registries.settings = {

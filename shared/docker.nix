@@ -5,8 +5,12 @@
   virtualisation.docker = {
     enable = true;
     enableOnBoot = false;
-    #storageDriver = "zfs";
-    autoPrune.enable = false;
+    autoPrune = {
+      enable = true;
+      dates = "2weeks";
+      flags = ["--volumes"]; # Also prune anonymous volumes.
+      allVolumes.enable = false; # Keep named volumes.
+    };
 
     daemon.settings = {
       # Adjust network size

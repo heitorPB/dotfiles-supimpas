@@ -149,6 +149,7 @@
           ./shared/docker.nix
           ./shared/tailscale.nix
           ./shared/openvpn.nix
+          ./shared/steam.nix
 
           # ZFS on impermanence from Chaotic
           chaotic.nixosModules.default

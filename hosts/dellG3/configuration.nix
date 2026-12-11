@@ -80,11 +80,10 @@
       enable = lib.mkForce true;
       enableOffloadCmd = lib.mkForce true;
     };
-    #sync.enable = lib.mkForce false;
     # Make sure to use the correct Bus ID values for your system!
-    # Get from sudo lshw -c display
-    intelBusId = "PCI:0@0:2:0";
-    nvidiaBusId = "PCI:1@0:0:0";
+    # Get from `lspci | grep -E 'VGA|3D'`
+    intelBusId = "PCI:0:2:0";
+    nvidiaBusId = "PCI:1:0:0";
   };
 
   hardware.graphics.extraPackages = with pkgs; [libva-vdpau-driver];

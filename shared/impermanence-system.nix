@@ -71,6 +71,7 @@
         ".config/calibre"
         ".config/darktable"
         ".config/exercism"
+        ".config/gamescope"
         ".config/gcloud"
         ".config/helm"
         ".config/k9s"
@@ -88,6 +89,7 @@
         ".local/share/Anki2"
         ".local/share/containers"
         ".local/share/direnv"
+        ".local/share/gamescope"
         ".local/share/nvim" # Mainly for tree-sitter parsers/queries
         ".local/share/orca-slicer"
         ".local/share/qBittorrent"
@@ -97,6 +99,7 @@
         ".local/share/zed"
         ".mozilla"
         ".ssh"
+        ".steam"
         "Calibre Library"
         "Downloads"
         "drive" # TODO: remove when NAS gets ready

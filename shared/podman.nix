@@ -19,7 +19,7 @@ in {
 
       autoPrune = {
         enable = true;
-        dates = "2weeks";
+        dates = "monthly";
         flags = ["--volumes"];
       };
     };

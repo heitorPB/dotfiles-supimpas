@@ -7,7 +7,8 @@
     enableOnBoot = false;
     autoPrune = {
       enable = true;
-      dates = "2weeks";
+      dates = "monthly";
+      randomizedDelaySec = "45min";
       flags = ["--volumes"]; # Also prune anonymous volumes.
       allVolumes.enable = false; # Keep named volumes.
     };

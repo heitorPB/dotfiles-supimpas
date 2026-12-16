@@ -166,7 +166,7 @@
     jq # JSON parser
     prek # Better pre-commit
     tmux # Moar terminals
-    yq # Like jq, but for YAML
+    yq-go # Like jq, but for YAML
 
     # Bash Development
     bash-language-server

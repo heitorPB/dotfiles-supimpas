@@ -160,6 +160,7 @@
 
     # Development and workflow
     claude-code # Added ~/.claude{,.json,.json.backup} to impermanence
+    codex # Added ~/.codex to impermanence
     git
     github-cli # Provides `gh`
     gnumake # For make

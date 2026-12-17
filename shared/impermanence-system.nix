@@ -66,6 +66,7 @@
           mode = "0700";
         }
         ".claude/"
+        ".codex/"
         ".config/asciinema"
         ".config/btop"
         ".config/calibre"
